@@ -7,22 +7,22 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlparse
 
-from chicken import ChickenDifficultySlice, calculate_chicken_death_point
-from darts import calculate_dart_throw
-from dice import calculate_dice_roll
-from hilo import HILO_GAME_MAX_ROUNDS_SOFT_LIMIT, calculate_hilo_results
-from keno import calculate_keno_hit_positions
-from mines import calculate_mines_positions
-from plinko import (
+from games.chicken import ChickenDifficultySlice, calculate_chicken_death_point
+from games.darts import calculate_dart_throw
+from games.dice import calculate_dice_roll
+from games.hilo import HILO_GAME_MAX_ROUNDS_SOFT_LIMIT, calculate_hilo_results
+from games.keno import calculate_keno_hit_positions
+from games.mines import calculate_mines_positions
+from games.plinko import (
     calculate_plinko_ball_path,
     calculate_plinko_multiplier,
     plinko_ball_path_to_multiplier_index,
     to_plinko_risk,
 )
-from provably_fair import RNGOptions
-from roulette import calculate_roulette_result, roulette_result_to_color
-from target import calculate_target_result
-from tower import TowerDifficulty, calculate_tower_levels
+from games.provably_fair import RNGOptions
+from games.roulette import calculate_roulette_result, roulette_result_to_color
+from games.target import calculate_target_result
+from games.tower import TowerDifficulty, calculate_tower_levels
 
 BASE_DIR = Path(__file__).resolve().parent
 WEB_DIR = BASE_DIR

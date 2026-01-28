@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import math
 
-from provably_fair import RNGOptions, floats_generator
+from .provably_fair import RNGOptions, floats_generator
 
 MINES_GAME_TILES_COUNT = 25
 

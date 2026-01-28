@@ -2,8 +2,8 @@ from __future__ import annotations
 
 import math
 
-from deck import DECK, card_id_to_card
-from provably_fair import RNGOptions, floats_generator
+from .deck import DECK, card_id_to_card
+from .provably_fair import RNGOptions, floats_generator
 
 HILO_GAME_MAX_ROUNDS_SOFT_LIMIT = 52
 

@@ -3,7 +3,7 @@ from __future__ import annotations
 import math
 from enum import Enum
 
-from provably_fair import RNGOptions, floats_generator
+from .provably_fair import RNGOptions, floats_generator
 
 
 class ChickenDifficultySlice(int, Enum):
